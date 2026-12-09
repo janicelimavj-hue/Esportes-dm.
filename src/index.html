@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="google-site-verification" content="cTGmyV-OPLBphIFVJywM9kgHCmObKGtFWHVcr2bM5-4" />
+<title>Esportes DM | Notícias de esportes, jogos ao vivo e tabelas</title>
+<meta name="description" content="Esportes DM: notícias de esportes, jogos ao vivo e tabelas do Brasileirão em um só lugar.">
+<link rel="canonical" href="https://esportedm.vercel.app/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#050805">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Esportes DM">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Esportes DM | Notícias de esportes, jogos ao vivo e tabelas">
+<meta property="og:description" content="Notícias de esportes, jogos ao vivo e tabelas do Brasileirão em um só lugar.">
+<meta property="og:url" content="https://esportedm.vercel.app/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚽%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Esportes DM","url":"https://esportedm.vercel.app/","inLanguage":"pt-BR"}</script>
+<link rel="stylesheet" href="/style.css">
+<style>#llist .empty{display:none}#ck{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:480px;z-index:60;background:#0b140b;border-top:2px solid var(--g);padding:14px 14px calc(14px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px #000c}#ck h4{color:var(--g);font-size:16px;margin:0 0 4px}#ck p{font-size:13px;line-height:1.4;font-weight:500;color:#dfe6df;margin:0 0 10px}#ck .bt{display:flex;gap:8px}#ck button{flex:1;background:var(--g);color:#000;border:1.5px solid var(--g);border-radius:10px;padding:11px 6px;font:inherit;font-size:14px;font-weight:700}#ck[hidden]{display:none}</style>
+
+</head>
+<body>
+<div class="app">
+<h1 style="position:absolute;left:-9999px">Esportes DM: notícias de esportes, jogos ao vivo e tabelas</h1>
+<noscript>Ative o JavaScript para ver o Esportes DM.</noscript>
+<div id="acct"></div>
+<header>
+  <svg class="ic" viewBox="0 0 24 24" style="width:36px;height:36px"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+  <div class="logo"><div class="ball">⚽</div><span>Esportes <b>DM</b></span></div>
+  <div class="hi">
+    <svg class="ic" viewBox="0 0 24 24" style="width:34px;height:34px"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg>
+    <div class="bell"><svg class="ic" viewBox="0 0 24 24" style="width:36px;height:36px"><path d="M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4"/></svg><i>3</i></div>
+  </div>
+</header>
+
+<div class="sp r1">
+  <a class="on" href="#"><span>⚽</span>Futebol</a>
+  <a href="#"><span>🏀</span>Basquete</a>
+  <a href="#"><span>🏐</span>Vôlei</a>
+  <a href="#"><span>🏎️</span>Automobilismo</a>
+  <a href="#"><span>🎾</span>Tênis</a>
+</div>
+<div class="sp r2">
+  <a href="#"><span>🥊</span>Boxe</a>
+  <a href="#"><span>🥊</span>MMA</a>
+  <a href="#"><span>🏈</span>Futebol Americano</a>
+  <a href="#"><span>⚾</span>Beisebol</a>
+  <a href="#"><span>🏏</span>Críquete</a>
+  <a href="#"><span style="font-size:26px;font-weight:700">›</span>Mais Esportes</a>
+</div>
+
+<div class="sp r3" hidden><a class="on" href="#"><span>⚽</span>Futebol</a><a href="#"><span>🏀</span>Basquete</a><a href="#"><span>🏐</span>Vôlei</a><a href="#"><span>🏎️</span>Automobilismo</a><a href="#"><span>🎾</span>Tênis</a><a href="#"><span>⊞</span>Mais Esportes</a></div>
+<div id="home"><div class="sec"><h2><em>🔥</em>DESTAQUES</h2><a href="#noticias">Ver mais ›</a></div>
+<div class="news" id="dlist"></div>
+
+<div class="sec"><h2><em>🗓️</em>JOGOS DE HOJE</h2><a href="#" data-p="tabelas">Ver tabela ›</a></div>
+<div class="games"><p class="empty" style="grid-column:1/-1">Nenhum jogo por enquanto.</p></div>
+
+</div><div id="news" hidden><div class="sec"><h2><em>📰</em>Notícias</h2><a href="#" id="more">Ver mais ›</a></div><div class="news" id="list"></div></div><div id="live" hidden><div class="sec"><h2><em>🟢</em>Ao Vivo</h2><a href="#">Ver todos ›</a></div><div class="news" id="llist"></div></div><div id="mais" hidden></div><div id="pg" hidden></div><div id="tab" hidden><div class="sec"><h2><em>🏆</em>Tabelas</h2><a href="#" style="font-size:12px">Atualização: Agora ⟳</a></div><div id="chips"></div><div id="tlist"></div><div id="mp" hidden></div><div id="sx" hidden></div></div><div class="ad" id="ad"><small>Publicidades</small><div class="cup">📸</div><h3>SIGA-NOS NAS <b>REDES SOCIAIS</b></h3><div class="go">INSTAGRAM ›</div></div>
+</div>
+
+<nav>
+  <a class="on" href="#"><svg class="ic" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg>Início</a>
+  <a href="#"><svg class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2"/><path d="M8 8a5.7 5.7 0 000 8M16 8a5.7 5.7 0 010 8M5 5a10 10 0 000 14M19 5a10 10 0 010 14"/></svg>Ao vivo</a>
+  <a href="#"><svg class="ic" viewBox="0 0 24 24"><rect x="5" y="3" width="15" height="18" rx="2"/><path d="M9 8h7M9 12h7M9 16h7M3 7v12a2 2 0 002 2"/></svg>Notícias</a>
+  <a href="#"><svg class="ic" viewBox="0 0 24 24" style="fill:#fff"><path d="M7 3h10v6a5 5 0 01-10 0zM7 5H3v2a4 4 0 004 4M17 5h4v2a4 4 0 01-4 4M12 14v4M8 21h8"/></svg>Tabelas</a>
+  <a href="#"><svg class="ic" viewBox="0 0 24 24" style="fill:#fff"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>Mais</a>
+</nav>
+<div id="srch" hidden><div class="sbar"><input id="sq" placeholder="Buscar notícias..." autocomplete="off"><a class="x" href="#" data-sxc>✕</a></div><div class="news" id="sr"></div></div>
+<div id="sh" hidden><div class="bk"></div><div class="sheet" id="shc"></div></div>
+<div id="ck" hidden><h4>Sua experiência completa no Esportes DM ⚽</h4><p>Usamos cookies necessários para o Esportes DM funcionar e, com a sua permissão, cookies de análise, funcionalidades e publicidade, que ajudam a carregar vídeos de gols, posts de redes sociais e anúncios que mantêm o Esportes DM gratuito. Você escolhe o que ativar.</p><div class="bt"><button data-ck-a>Aceitar e continuar</button><button data-ck-r>Recusar não essenciais</button></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="/app1.js" charset="utf-8"></script>
+<script src="/app2.js" charset="utf-8"></script>
+<script src="/app3.js" charset="utf-8"></script>
+<script src="/app4.js" charset="utf-8"></script>
+<script src="/app5.js" charset="utf-8"></script>
+<script src="/app6.js" charset="utf-8"></script>
+<script src="/app7.js" charset="utf-8"></script>
+<script src="/app8.js" charset="utf-8"></script>
+
+</body>
+</html>
