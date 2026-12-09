@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://esportedm.vercel.app/sitemap.xml

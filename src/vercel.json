@@ -1,0 +1,9 @@
+{
+  "functions": {
+    "api/noticia.js": { "includeFiles": "index.html" }
+  },
+  "rewrites": [
+    { "source": "/noticia/:slug", "destination": "/api/noticia?slug=:slug" },
+    { "source": "/sitemap.xml", "destination": "/api/sitemap" }
+  ]
+}
